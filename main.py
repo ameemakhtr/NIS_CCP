@@ -17,6 +17,8 @@ from attack import FrequencyAnalyzer, KnownPlaintextAttacker
 from benchmark import benchmark_ciphers, benchmark_attack
 
 
+import utils.transport
+import utils.session
 def print_banner():
     print("""
 ========================================================================
